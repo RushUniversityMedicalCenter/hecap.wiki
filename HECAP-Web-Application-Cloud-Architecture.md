@@ -1,2 +1,2 @@
 Azure Cloud Architecture
-![HECAP Azure Cloud Architecture ](https://github.com/RushUniversityMedicalCenter/hecap/assets/126608386/10c0dbad-a5b4-4fba-a7f3-261ec3d76bfa)
+![hecap-web-app-cloud-arch](https://github.com/RushUniversityMedicalCenter/hecap/assets/126608386/8b27f0be-c3d1-4390-bf07-f124693de58e)
