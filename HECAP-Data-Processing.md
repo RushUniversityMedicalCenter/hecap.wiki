@@ -1,1 +1,1 @@
-[![](hecap_flow.jpg)](https://github.com/RushUniversityMedicalCenter/hecap/blob/8b3dc49b0d0f4444f93af9f7d943ae28d4c9d892/hecap_flow.jpg)
+![hecap_flow](https://github.com/RushUniversityMedicalCenter/hecap/assets/72506809/ec985bf1-8d1b-4213-9210-0e36028da56c)
